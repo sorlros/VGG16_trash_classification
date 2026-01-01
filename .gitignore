@@ -1,4 +1,4 @@
-DATASET/
-DATASET_SECONDARY
-error_visual_reports/
-error_analysis/
+DATASET/*
+DATASET_SECONDARY/*
+error_visual_reports/*
+error_analysis/*
